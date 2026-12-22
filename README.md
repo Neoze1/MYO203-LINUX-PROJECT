@@ -5,7 +5,7 @@
 **Öğrenci Numarası:** 2520171018
 
 
-## BTK AKADEMİ SERTİFİKALARI
+## BTK Akademi Sertifikaları
 
 
 [Git ve GitHub Katılım Sertifikası](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=53ae4d86-ca84-4da1-a2f6-4b8521ed0134)
